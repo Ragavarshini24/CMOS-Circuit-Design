@@ -2,19 +2,26 @@
 
 ## Index
 
-1. Introduction to NMOS Transistor
-2. NMOS Structure and Surface Inversion
-3. Threshold Voltage and Body Effect
-4. NMOS Operating Regions
+**1.** Introduction to NMOS Transistor
+
+**2.** NMOS Structure and Surface Inversion
+
+**3.** Threshold Voltage and Body Effect
+
+**4.** NMOS Operating Regions
    - Cut-off Region
    - Linear (Resistive) Region
    - Saturation Region
-5. Drain Current Equations
-6. Introduction to SPICE Simulation
-7. SPICE Netlist and Circuit Description
-8. MOSFET Model Parameters and PVT Corners
-9. NGSPICE Simulation and Waveform Analysis
-10. Conclusion
+
+**5.** Drain Current Equations
+
+**6.** Introduction to SPICE Simulation
+
+**7.** SPICE Netlist and Circuit Description
+
+**8.** MOSFET Model Parameters and PVT Corners
+
+**9.** NGSPICE Simulation and Waveform Analysis
 
 ---
 
