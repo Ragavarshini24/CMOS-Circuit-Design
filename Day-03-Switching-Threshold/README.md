@@ -154,7 +154,7 @@ Plot the Voltage Transfer Characteristic:
 plot v(out) vs v(in)
 ```
 
-### Screenshots 2 - DC VTC Plot
+### Screenshot 2 - DC VTC Plot
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-22 173653" src="https://github.com/user-attachments/assets/d2dfc158-357c-4c32-b738-811e37333779" />
 
